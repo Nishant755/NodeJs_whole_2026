@@ -2,7 +2,7 @@ const mongoose = require("mongoose");
 
 mongoose
   .connect(
-    "mongodb+srv://sangammukherjee2022:sangammukherjee2024@cluster0.7qjl1.mongodb.net/"
+    "mongodb+srv://sangammukherjee2022:[EMAIL_ADDRESS]/?appName=Cluster0"
   )
   .then(() => console.log("database connected successfully"))
   .catch((e) => console.log(e));
